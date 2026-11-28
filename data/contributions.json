@@ -1478,13 +1478,17 @@
     },
     {
       "date": "2026-11-27",
-      "level": 1
+      "level": 2
+    },
+    {
+      "date": "2026-11-28",
+      "level": 0
     }
   ],
   "stats": {
     "total_active_days": 267,
     "longest_streak": 115,
-    "current_streak": 115,
+    "current_streak": 0,
     "best_day": "2026-04-18",
     "monthly_active_days": {
       "2025-11": 5,
@@ -1501,6 +1505,6 @@
       "2026-10": 31,
       "2026-11": 27
     },
-    "generated_at": "2026-11-27T16:34:58.161536+00:00"
+    "generated_at": "2026-11-28T15:27:09.867395+00:00"
   }
 }
